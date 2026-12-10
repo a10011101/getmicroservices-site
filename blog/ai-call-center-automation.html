@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9P3QLH1BY4"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9P3QLH1BY4');</script>
+  <meta charset="UTF-8"/>
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Call Center: What AI for Call Centers Should Handle First | GetMicroservices</title>
+  <meta name="description" content="An AI call center for small teams. What AI for call centers should automate first, which call center automation to skip, and how to pilot it in two weeks."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="canonical" href="https://getmicroservices.com/blog/ai-call-center-automation"/>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    :root{--bg:#f5f3ee;--bg2:#edeae2;--bg3:#e5e1d8;--fg:#1a170f;--muted:#6b6757;--accent:#b5006a;--yellow:#a07200;--blue:#0066cc;--blue-hover:#0052a3;--green:#3a7a00;--border:#ccc9bc;--border-bright:#a8a493;}
+    [data-theme="dark"]{--bg:#1a170f;--bg2:#1f1c13;--bg3:#252018;--fg:#eceae5;--muted:#9b9888;--accent:#ee82cf;--yellow:#f7d51d;--blue:#209cee;--blue-hover:#108de0;--green:#92cc41;--border:#3a3628;--border-bright:#5a5540;}
+    html{scroll-behavior:smooth;}
+    body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--fg);font-size:1rem;line-height:1.6;overflow-x:hidden;}
+    body::after{content:'';position:fixed;top:0;left:0;right:0;bottom:0;background:repeating-linear-gradient(0deg,transparent,transparent 3px,rgba(0,0,0,0.015) 3px,rgba(0,0,0,0.015) 4px);pointer-events:none;z-index:9999;}
+    nav{position:sticky;top:0;z-index:100;background:var(--bg);border-bottom:3px solid var(--yellow);padding:0 5%;display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:64px;}
+    .nav-logo{padding:10px 0;display:flex;flex-direction:column;text-decoration:none;}
+    .nav-logo span{font-family:'Space Grotesk',sans-serif;font-size:clamp(1.1rem,2.5vw,1.5rem);font-weight:400;color:var(--fg);letter-spacing:-0.01em;line-height:1;}
+    .nav-logo span .accent{color:var(--accent);}
+    .nav-logo span .yellow{color:var(--yellow);}
+    .nav-links{display:flex;gap:8px;list-style:none;flex-wrap:wrap;padding:10px 0;}
+    .nav-links a{color:#fff;text-decoration:none;font-size:0.82rem;font-weight:600;padding:6px 12px;border:3px solid var(--fg);background:var(--blue);display:inline-block;transition:background 0.15s;font-family:'Space Grotesk',sans-serif;}
+    .nav-links a:hover{background:var(--blue-hover);text-decoration:underline;}
+    .nav-links .nav-cta{background:var(--accent);border-color:var(--fg);color:#fff;}
+    .nav-links .nav-cta:hover{background:#8c0052;}
+    .theme-toggle{background:none;border:2px solid var(--border-bright);color:var(--fg);font-size:1rem;padding:4px 8px;cursor:pointer;line-height:1;}
+    .article-header{padding:60px 5% 48px;border-bottom:2px solid var(--border);background:var(--bg2);}
+    .back-link{display:inline-block;font-family:'Fira Code',monospace;font-size:0.75rem;color:var(--muted);text-decoration:none;margin-bottom:24px;}
+    .back-link:hover{color:var(--accent);}
+    .back-link::before{content:'< ';}
+    .article-meta{display:flex;gap:14px;align-items:center;margin-bottom:20px;flex-wrap:wrap;}
+    .meta-date{font-family:'Fira Code',monospace;font-size:0.72rem;color:var(--muted);}
+    .meta-tag{font-family:'Space Grotesk',sans-serif;font-size:0.7rem;color:var(--bg);background:var(--accent);padding:3px 8px;}
+    .meta-readtime{font-family:'Fira Code',monospace;font-size:0.72rem;color:var(--bg);background:var(--green);padding:3px 8px;}
+    .article-header h1{font-family:'Space Grotesk',sans-serif;font-size:clamp(1.2rem,3vw,2rem);line-height:1.4;margin-bottom:16px;}
+    .article-header .lead{color:var(--muted);font-size:0.92rem;line-height:1.75;max-width:640px;border-left:3px solid var(--yellow);padding-left:16px;}
+    .article-body{max-width:720px;margin:0 auto;padding:60px 5%;}
+    .article-body h2{font-family:'Space Grotesk',sans-serif;font-size:1.05rem;margin:40px 0 14px;color:var(--fg);}
+    .article-body h2::before{content:'## ';color:var(--muted);font-family:'Fira Code',monospace;font-size:0.85rem;}
+    .article-body p{color:var(--muted);font-size:0.9rem;line-height:1.8;margin-bottom:18px;}
+    .article-body p strong{color:var(--fg);}
+    .article-body a{color:var(--accent);}
+    .article-body ul{list-style:none;margin:0 0 18px 0;}
+    .article-body ul li{font-size:0.88rem;color:var(--muted);padding:6px 0 6px 20px;position:relative;line-height:1.7;}
+    .article-body ul li::before{content:'>';position:absolute;left:0;color:var(--green);font-weight:700;font-family:monospace;}
+    .result-box{background:var(--bg2);border:2px solid var(--green);padding:24px;margin:32px 0;}
+    .result-box .result-title{font-family:'Fira Code',monospace;font-size:0.72rem;color:var(--green);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:14px;}
+    .result-box ul li::before{content:'→';}
+    footer{background:var(--bg);border-top:3px solid var(--yellow);padding:40px 5% 24px;text-align:center;}
+    footer p{color:var(--muted);font-size:0.78rem;}
+    footer a{color:var(--accent);text-decoration:none;}
+    @media(max-width:768px){nav{padding:0 4%;}.article-header,.article-body{padding-left:4%;padding-right:4%;}}
+  </style>
+  <meta property="og:title" content="AI Call Center: What AI for Call Centers Should Handle First"/>
+  <meta property="og:description" content="An AI call center for small teams. What AI for call centers should automate first, which call center automation to skip, and how to pilot it in two weeks."/>
+  <meta property="og:type" content="article"/>
+  <meta property="og:url" content="https://getmicroservices.com/blog/ai-call-center-automation"/>
+  <meta property="og:site_name" content="GetMicroservices"/>
+  <meta name="twitter:card" content="summary"/>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "AI Call Center: What AI for Call Centers Should Handle First",
+    "description": "An AI call center for small teams. What AI for call centers should automate first, which call center automation to skip, and how to pilot it in two weeks.",
+    "url": "https://getmicroservices.com/blog/ai-call-center-automation",
+    "datePublished": "2026-12-10",
+    "dateModified": "2026-12-10",
+    "author": {
+      "@type": "Organization",
+      "name": "GetMicroservices"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "GetMicroservices",
+      "url": "https://getmicroservices.com"
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://getmicroservices.com/blog/ai-call-center-automation"
+    }
+  }
+  </script>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="/">
+    <span>Get<span class="accent">Micro</span><span class="yellow">Services</span></span>
+    <span style="font-family:'Fira Code',monospace;font-size:0.62rem;color:var(--muted);margin-top:3px;">// done-for-you automation agency</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="/#services">Services</a></li>
+    <li><a href="/#how">How It Works</a></li>
+    <li><a href="/#pricing">Pricing</a></li>
+    <li><a href="/#faq">FAQ</a></li>
+    <li><a href="/about">About</a></li>
+    <li><a href="/blog">Blog</a></li>
+    <li><a href="/#contact" class="nav-cta">Start Now</a></li>
+  </ul>
+  <button class="theme-toggle" onclick="document.documentElement.toggleAttribute('data-theme')" aria-label="Toggle dark mode">◐</button>
+</nav>
+<div class="article-header">
+  <a class="back-link" href="/blog/">Back to Blog</a>
+  <div class="article-meta">
+    <span class="meta-date">2026-12-10</span>
+    <span class="meta-tag">guide</span>
+    <span class="meta-readtime">8 min read</span>
+  </div>
+  <h1>AI Call Center: What AI for Call Centers Should Handle First</h1>
+  <p class="lead">A practical guide to an AI call center for owners who live on the phone. What to automate, what to leave with a person, and how to tell real call center automation from a demo that never answers a live caller.</p>
+</div>
+<div class="article-body">
+  <p>Most owners searching for an <strong>AI call center</strong> do not run a 200-seat floor. They run a plumbing company, a clinic, a salon, or a small agency, and the phone rings while everyone is already busy. This page is about that version of the problem. What an AI call center should do, what <strong>AI for call centers</strong> should leave to a person, and how to tell a working setup from a demo that never answers a live caller.</p>
+  <p>You do not need a new phone system to start. You need one painful call type handled the same way every time, in tools you already pay for, with a person still available when the call is not routine.</p>
+
+  <h2>What an AI Call Center Actually Is</h2>
+  <p>An <strong>AI call center</strong> is a phone workflow that answers, routes, or follows up without a person sitting on the line for every call. The AI part is narrow. It listens, matches the request to a short list of jobs you approved, and either completes that job or hands the call to a human with a written summary.</p>
+  <p>It is not a chatbot pasted onto your website and labeled a call center. It is not a nine-option phone menu. And it is not a promise that you can fire the person who handles angry customers, billing disputes, and anything that needs a judgment call.</p>
+  <p>If the useful outcome is a text, a booking, or a note in the CRM, you are looking at call center automation. The voice is optional. Plenty of small firms get more from a missed-call text than from a talking agent, because the caller was driving and did not want a conversation. They wanted a slot.</p>
+
+  <h2>AI for Call Centers: Five Jobs Worth Doing First</h2>
+  <p><strong>AI for call centers</strong> earns its cost on jobs that happen every day and have a clear done state. Start with one. Add the next only after the first one survives a week of real callers.</p>
+  <ul>
+    <li><strong>Missed-call recovery.</strong> The phone rings out or hits voicemail. Within a minute the caller gets a text: who you are, a booking link or two questions, and a way to reply STOP. Most people will not leave a voicemail. They will reply to a text.</li>
+    <li><strong>After-hours answers.</strong> Hours, service area, starting price, and whether you can come this week. The agent only speaks from a short approved list. If the question is not on the list, it takes a message and says a person will call back.</li>
+    <li><strong>Booking and reschedule.</strong> A caller who already knows what they want gets a time on the calendar, a confirmation, and a reminder. The same pattern is covered in <a href="/blog/automate-appointment-booking-small-business">appointment booking automation</a>.</li>
+    <li><strong>Call notes in the CRM.</strong> After a human call, a short summary lands on the contact: what they asked, what was promised, and the next step. Nobody retypes it from memory at 6pm.</li>
+    <li><strong>Simple outbound reminders.</strong> Appointment tomorrow, invoice overdue, quote still open. One question, one link, and a person if they reply with anything other than yes or no.</li>
+  </ul>
+  <p>A trades firm and a dental practice both lose money on the first two jobs, but the failure cases differ. A plumber's after-hours caller may be a burst pipe. A clinic's caller may be describing symptoms you should not let a bot advise on. See <a href="/blog/ai-for-trades-business">AI for trades businesses</a> and <a href="/blog/ai-for-dental-practice">AI for dental practices</a> for those edges.</p>
+
+  <h2>Call Center Automation vs Another Person on the Phones</h2>
+  <p><strong>Call center automation</strong> is the right buy when the calls are repetitive and the answer is already written down somewhere. Hiring is the right buy when the calls are the product. A sales floor that lives on nuance does not get replaced by a script. A front desk that spends half the day saying the same four things does.</p>
+  <ul>
+    <li><strong>Automate</strong> the calls a new hire could handle from a one-page cheat sheet on day one.</li>
+    <li><strong>Keep a person</strong> for quotes that need a site visit, complaints, insurance questions, and anyone who asks for a human.</li>
+    <li><strong>Do not do both badly.</strong> An automated greeting that traps people in a loop, then dumps them in voicemail, is worse than a person who calls back within the hour.</li>
+  </ul>
+  <p>If your wider support pile is email and chat rather than the phone, start there instead. <a href="/blog/ai-customer-support-automation">AI customer support automation</a> and <a href="/blog/customer-service-automation">customer service automation</a> cover that side. The phone is just the channel where a slow reply is a hang-up.</p>
+
+  <h2>An Automated Call Center on One Page</h2>
+  <p>An <strong>automated call center</strong> you can actually run fits on one page. If the diagram needs a legend, it is too big for a first version.</p>
+  <p>Here is a missed-call flow that is specific enough to build:</p>
+  <ul>
+    <li>Trigger: inbound call to your existing number, not answered within 20 seconds, or sent to voicemail.</li>
+    <li>Filter: ignore numbers you have marked as spam, and ignore callers who texted STOP before.</li>
+    <li>Action: send one text from the same number, with your name, a booking link, and STOP instructions.</li>
+    <li>If they reply with a time or a question on the approved list, book it or answer it.</li>
+    <li>If they reply with anything else, alert a named person and stop the bot.</li>
+    <li>Log the call, the text, and the outcome on the contact.</li>
+    <li>Done means a test call from a new number produces the text in under a minute, ten times in a row, and a "talk to a person" reply creates exactly one alert.</li>
+  </ul>
+  <p>That is a complete job. It is not a transformation program. A single workflow like this is often live in 3 to 7 days once the phone number and the calendar are accessible. A stack that also covers after-hours voice and CRM notes is closer to 2 to 4 weeks, because each path has to be tested with real calls, not a demo script.</p>
+
+  <h2>Call Center Automation Software: Platform or a Small Build</h2>
+  <p><strong>Call center automation software</strong> sold to large teams assumes you have queues, supervisors, scorecards, and dozens of agents. That software can be the right answer at that size. It is a poor first purchase for a company where two people share one phone.</p>
+  <p>Buy a platform when you already have agents who need routing, recording, and reporting every day. Build a small workflow when you have a phone number, a calendar, and one job that keeps falling on the floor. The second option should live in accounts you can log into and export. If the builder disappears, the texts should still go out.</p>
+  <p>Price the job, not the category. At GetMicroservices a single automation starts from $499, and a larger package that ties the phone, the calendar, and the CRM together starts from $1,499. Fixed before anyone starts. No retainer required to keep what you already paid for. A full contact-center suite is a different budget, often a monthly seat fee that only makes sense once several people live in it all day.</p>
+  <p>The order of work is the same as any other small-business automation. Name the job, clean up the messy exceptions, then build. <a href="/blog/ai-automation-services-for-small-business">AI automation services for small business</a> walks through that order if the phone is only one part of the pile.</p>
+
+  <h2>Call Center AI Automation That Hands Back to a Human</h2>
+  <p><strong>Call center AI automation</strong> fails in a predictable way. The agent answers a question it was not given. A wrong price, an invented arrival window, or medical advice is worse than silence. The fix is a short allow-list and a hard handoff.</p>
+  <ul>
+    <li>The agent may state hours, service area, and prices you wrote down. Nothing else.</li>
+    <li>Billing disputes, complaints, emergencies, and "I want a person" go to a human immediately.</li>
+    <li>If it is not confident, it takes a name, a number, and a one-line reason, then stops talking.</li>
+    <li>A named person on your team sees the handoff. "Someone will look at the dashboard" is not a handoff.</li>
+    <li>Tell the caller they are speaking with an automated assistant if they ask. Do not dress it up as a staff member.</li>
+  </ul>
+  <p>Recording rules depend on where you and the caller are. Some places require everyone on the call to know it is recorded. Do not guess. If you cannot say which rule applies, do not record. A text log of what was promised is enough for most small firms.</p>
+
+  <h2>How to Pilot an AI Call Center in Two Weeks</h2>
+  <p>Do not replace the phones on a Monday and hope. Run one number, one job, and a written check.</p>
+  <ul>
+    <li>Week 1: missed-call text only, during work hours, with a person still answering when they can. Read every text that goes out.</li>
+    <li>Week 2: turn on after-hours for the approved questions only. Keep a callback promise you can keep the next morning.</li>
+    <li>Acceptance check: ten test calls behave correctly, and a real week of calls produces no wrong price and no double booking.</li>
+  </ul>
+  <p>If the text annoys people, you will know in a few days. Change the wording or stop. If it books work you were losing to voicemail, keep it and only then talk about a voice agent.</p>
+  <p>On the build call, ask four questions and write down the answers:</p>
+  <ul>
+    <li>Whose login owns the phone connection and the workflow on the day you finish?</li>
+    <li>What happens when the calendar or the texting provider is down for an hour?</li>
+    <li>What do we keep if we stop after this one job?</li>
+    <li>Can you place a live test call and show the text, the booking, and the handoff, not a slide about them?</li>
+  </ul>
+
+  <div class="result-box">
+    <div class="result-title">Plain-English Summary</div>
+    <ul>
+      <li>An AI call center for a small team is one phone job, not a 200-seat platform</li>
+      <li>AI for call centers should start with missed-call texts, after-hours answers from an approved list, or booking</li>
+      <li>Call center automation beats another hire only when the answer already fits on a cheat sheet</li>
+      <li>Skip call center automation software built for agent queues until you actually have a queue</li>
+      <li>A single workflow is often live in 3 to 7 days. Here it starts from $499, with a phone plus calendar plus CRM package from $1,499</li>
+    </ul>
+  </div>
+  <p>If the phone is the leak, send the one call type you are tired of losing. <a href="/#contact">Book a free 20-minute walkthrough</a> and we will tell you whether a missed-call text, an after-hours agent, or neither is the right first build.</p>
+</div>
+<footer>
+  <p>© 2026 <a href="/">GetMicroservices</a> · <a href="/blog/">Blog</a> · <a href="/#contact">Contact</a></p>
+</footer>
+</body>
+</html>
