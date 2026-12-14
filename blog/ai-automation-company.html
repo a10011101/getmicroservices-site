@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9P3QLH1BY4"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9P3QLH1BY4');</script>
+  <meta charset="UTF-8"/>
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>What an AI Automation Company Actually Does (and Costs) | GetMicroservices</title>
+  <meta name="description" content="What an AI automation company does, which AI automation services you can buy, real pricing, and how a typical build runs week by week."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="canonical" href="https://getmicroservices.com/blog/ai-automation-company"/>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    :root{--bg:#f5f3ee;--bg2:#edeae2;--bg3:#e5e1d8;--fg:#1a170f;--muted:#6b6757;--accent:#b5006a;--yellow:#a07200;--blue:#0066cc;--blue-hover:#0052a3;--green:#3a7a00;--border:#ccc9bc;--border-bright:#a8a493;}
+    [data-theme="dark"]{--bg:#1a170f;--bg2:#1f1c13;--bg3:#252018;--fg:#eceae5;--muted:#9b9888;--accent:#ee82cf;--yellow:#f7d51d;--blue:#209cee;--blue-hover:#108de0;--green:#92cc41;--border:#3a3628;--border-bright:#5a5540;}
+    html{scroll-behavior:smooth;}
+    body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--fg);font-size:1rem;line-height:1.6;overflow-x:hidden;}
+    body::after{content:'';position:fixed;top:0;left:0;right:0;bottom:0;background:repeating-linear-gradient(0deg,transparent,transparent 3px,rgba(0,0,0,0.015) 3px,rgba(0,0,0,0.015) 4px);pointer-events:none;z-index:9999;}
+    nav{position:sticky;top:0;z-index:100;background:var(--bg);border-bottom:3px solid var(--yellow);padding:0 5%;display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:64px;}
+    .nav-logo{padding:10px 0;display:flex;flex-direction:column;text-decoration:none;}
+    .nav-logo span{font-family:'Space Grotesk',sans-serif;font-size:clamp(1.1rem,2.5vw,1.5rem);font-weight:400;color:var(--fg);letter-spacing:-0.01em;line-height:1;}
+    .nav-logo span .accent{color:var(--accent);}
+    .nav-logo span .yellow{color:var(--yellow);}
+    .nav-links{display:flex;gap:8px;list-style:none;flex-wrap:wrap;padding:10px 0;}
+    .nav-links a{color:#fff;text-decoration:none;font-size:0.82rem;font-weight:600;padding:6px 12px;border:3px solid var(--fg);background:var(--blue);display:inline-block;transition:background 0.15s;font-family:'Space Grotesk',sans-serif;}
+    .nav-links a:hover{background:var(--blue-hover);text-decoration:underline;}
+    .nav-links .nav-cta{background:var(--accent);border-color:var(--fg);color:#fff;}
+    .nav-links .nav-cta:hover{background:#8c0052;}
+    .theme-toggle{background:none;border:2px solid var(--border-bright);color:var(--fg);font-size:1rem;padding:4px 8px;cursor:pointer;line-height:1;}
+    .article-header{padding:60px 5% 48px;border-bottom:2px solid var(--border);background:var(--bg2);}
+    .back-link{display:inline-block;font-family:'Fira Code',monospace;font-size:0.75rem;color:var(--muted);text-decoration:none;margin-bottom:24px;}
+    .back-link:hover{color:var(--accent);}
+    .back-link::before{content:'< ';}
+    .article-meta{display:flex;gap:14px;align-items:center;margin-bottom:20px;flex-wrap:wrap;}
+    .meta-date{font-family:'Fira Code',monospace;font-size:0.72rem;color:var(--muted);}
+    .meta-tag{font-family:'Space Grotesk',sans-serif;font-size:0.7rem;color:var(--bg);background:var(--accent);padding:3px 8px;}
+    .meta-readtime{font-family:'Fira Code',monospace;font-size:0.72rem;color:var(--bg);background:var(--green);padding:3px 8px;}
+    .article-header h1{font-family:'Space Grotesk',sans-serif;font-size:clamp(1.2rem,3vw,2rem);line-height:1.4;margin-bottom:16px;}
+    .article-header .lead{color:var(--muted);font-size:0.92rem;line-height:1.75;max-width:640px;border-left:3px solid var(--yellow);padding-left:16px;}
+    .article-body{max-width:720px;margin:0 auto;padding:60px 5%;}
+    .article-body h2{font-family:'Space Grotesk',sans-serif;font-size:1.05rem;margin:40px 0 14px;color:var(--fg);}
+    .article-body h2::before{content:'## ';color:var(--muted);font-family:'Fira Code',monospace;font-size:0.85rem;}
+    .article-body p{color:var(--muted);font-size:0.9rem;line-height:1.8;margin-bottom:18px;}
+    .article-body p strong{color:var(--fg);}
+    .article-body a{color:var(--accent);}
+    .article-body ul{list-style:none;margin:0 0 18px 0;}
+    .article-body ul li{font-size:0.88rem;color:var(--muted);padding:6px 0 6px 20px;position:relative;line-height:1.7;}
+    .article-body ul li::before{content:'>';position:absolute;left:0;color:var(--green);font-weight:700;font-family:monospace;}
+    .result-box{background:var(--bg2);border:2px solid var(--green);padding:24px;margin:32px 0;}
+    .result-box .result-title{font-family:'Fira Code',monospace;font-size:0.72rem;color:var(--green);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:14px;}
+    .result-box ul li::before{content:'→';}
+    footer{background:var(--bg);border-top:3px solid var(--yellow);padding:40px 5% 24px;text-align:center;}
+    footer p{color:var(--muted);font-size:0.78rem;}
+    footer a{color:var(--accent);text-decoration:none;}
+    @media(max-width:768px){nav{padding:0 4%;}.article-header,.article-body{padding-left:4%;padding-right:4%;}}
+  </style>
+  <meta property="og:title" content="What an AI Automation Company Actually Does (and Costs)"/>
+  <meta property="og:description" content="What an AI automation company does, which AI automation services you can buy, real pricing, and how a typical build runs week by week."/>
+  <meta property="og:type" content="article"/>
+  <meta property="og:url" content="https://getmicroservices.com/blog/ai-automation-company"/>
+  <meta property="og:site_name" content="GetMicroservices"/>
+  <meta name="twitter:card" content="summary"/>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "What an AI Automation Company Actually Does (and Costs)",
+    "description": "What an AI automation company does, which AI automation services you can buy, real pricing, and how a typical build runs week by week.",
+    "url": "https://getmicroservices.com/blog/ai-automation-company",
+    "datePublished": "2026-12-14",
+    "dateModified": "2026-12-14",
+    "author": {
+      "@type": "Organization",
+      "name": "GetMicroservices"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "GetMicroservices",
+      "url": "https://getmicroservices.com"
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://getmicroservices.com/blog/ai-automation-company"
+    }
+  }
+  </script>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="/">
+    <span>Get<span class="accent">Micro</span><span class="yellow">Services</span></span>
+    <span style="font-family:'Fira Code',monospace;font-size:0.62rem;color:var(--muted);margin-top:3px;">// done-for-you automation agency</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="/#services">Services</a></li>
+    <li><a href="/#how">How It Works</a></li>
+    <li><a href="/#pricing">Pricing</a></li>
+    <li><a href="/#faq">FAQ</a></li>
+    <li><a href="/about">About</a></li>
+    <li><a href="/blog">Blog</a></li>
+    <li><a href="/#contact" class="nav-cta">Start Now</a></li>
+  </ul>
+  <button class="theme-toggle" onclick="document.documentElement.toggleAttribute('data-theme')" aria-label="Toggle dark mode">◐</button>
+</nav>
+<div class="article-header">
+  <a class="back-link" href="/blog/">Back to Blog</a>
+  <div class="article-meta">
+    <span class="meta-date">2026-12-14</span>
+    <span class="meta-tag">guide</span>
+    <span class="meta-readtime">8 min read</span>
+  </div>
+  <h1>What an AI Automation Company Actually Does (and Costs)</h1>
+  <p class="lead">An inside view of the work. The services on the menu, the price ranges that are normal, and what a build actually looks like between kickoff and handover.</p>
+</div>
+<div class="article-body">
+  <p>Most pages about hiring an <strong>AI automation company</strong> are buyer guides. This one is the other half of the picture: what the work actually is. If you know what a company does between kickoff and handover, you can price it, scope it, and tell quickly whether the firm across the table does this for a living.</p>
+  <p>We run one of these companies. The honest version of the job is less futuristic than the ads suggest. It is plumbing. Good plumbing, with language models in a few of the pipes, but plumbing. The value is that water comes out of the tap every time.</p>
+
+  <h2>What an AI Automation Company Does Day to Day</h2>
+  <p>The core job is turning a repeated manual task into a workflow that runs without a person. A workflow has a trigger (a form submission, an inbound email, a new row, a missed call), a few processing steps, and an output your team already uses (a CRM record, a Slack message, a draft invoice, a text to a customer).</p>
+  <p>The AI part is narrower than the name implies. Models are used where judgment used to force a human into the loop: reading a messy email and extracting the order, classifying a support ticket, drafting a reply for approval, summarizing a call. Everything around the model is ordinary integration work. In a typical build, maybe 20 percent of the steps touch a model. The other 80 percent move data reliably between systems.</p>
+  <p>That ratio matters when you evaluate vendors. A firm that talks only about models and never about error handling, retries, or what happens when an API is down has not shipped much. Boring questions are the tell of real experience.</p>
+
+  <h2>AI Automation Services on the Menu</h2>
+  <p>Across the industry, <strong>AI automation services</strong> cluster into a short list. Almost every engagement is one of these or a combination:</p>
+  <ul>
+    <li><strong>Lead handling.</strong> New inquiry captured, enriched, scored, logged in the CRM, first reply sent within a minute. The speed-to-lead gap is where most small firms bleed revenue.</li>
+    <li><strong>Document processing.</strong> Invoices, quotes, intake forms. A model reads the document, structured data lands in your accounting or ops tool. We cover the mechanics in <a href="/blog/automate-invoice-processing">invoice automation</a>.</li>
+    <li><strong>Customer support.</strong> Ticket triage, suggested replies, a bot that answers the questions that make up half the queue. More in <a href="/blog/ai-customer-support-automation">AI customer support automation</a>.</li>
+    <li><strong>Internal reporting.</strong> Numbers pulled from three tools into one morning summary, so nobody builds the same spreadsheet every Friday.</li>
+    <li><strong>Scheduling and follow-up.</strong> Reminders, no-show recovery, review requests, re-booking. Small messages, sent on time, at volume.</li>
+  </ul>
+  <p>If a proposed project does not resemble anything on that list, ask why. Novel problems exist, but most businesses lose their hours to the same five leaks.</p>
+
+  <h2>What an AI Automation Company Costs</h2>
+  <p>There are three pricing models in the market, and the model tells you more than the number.</p>
+  <ul>
+    <li><strong>Fixed price per workflow.</strong> A defined trigger, defined steps, a defined result. Typical range is a few hundred to a few thousand dollars per automation. At GetMicroservices a single build starts at $499 and larger packages start at $1,499.</li>
+    <li><strong>Monthly retainer.</strong> Normal when workflows change often or new ones ship every month. A warning sign when it is required just to keep what you already paid for running.</li>
+    <li><strong>Hourly consulting.</strong> Fine for discovery and audits. Risky for builds, because the incentive points away from finishing.</li>
+  </ul>
+  <p>A reasonable sanity check: a single automation that saves a team two hours a day pays for a $1,000 build inside a month at almost any wage. If the quote needs a year to break even, the scope is wrong or the price is.</p>
+
+  <h2>Company, Agency, or In-House Hire</h2>
+  <p>The label on the website barely matters; an <strong>AI automation agency</strong> and an AI automation company sell the same work. The real decision is between buying outcomes and buying capacity.</p>
+  <p>Buy from a company when you want one to five specific jobs built, documented, and left running in accounts you own. Hire in-house when automation requests arrive weekly and a backlog has formed; that is a role, not a project. The freelancer middle ground works for a single integration between two tools, with the known risk that the one person who understands it is sometimes unavailable. We compared the vendor types in detail in <a href="/blog/ai-automation-companies">AI automation companies: how to choose one</a> and <a href="/blog/ai-automation-agencies">AI automation agencies</a>.</p>
+
+  <h2>What a Build Looks Like, Week by Week</h2>
+  <p>A typical single-workflow engagement at a competent shop runs like this:</p>
+  <ul>
+    <li><strong>Days 1-2: scoping.</strong> One call. The deliverable is a paragraph: trigger, steps, output, and what "done" means. You should recognize your business in it.</li>
+    <li><strong>Days 2-4: build.</strong> The workflow is assembled and run against real historical data, not demo records. Edge cases surface here: the invoice with no PO number, the lead with an emoji in the phone field.</li>
+    <li><strong>Days 4-6: parallel run.</strong> The automation runs alongside the human process. Outputs are compared. Nobody switches off the old way until the new way matches it.</li>
+    <li><strong>Day 7: handover.</strong> Credentials in your accounts, a one-page note on what triggers it and who to message if it stops, and a support window measured in weeks.</li>
+  </ul>
+  <p>Multi-workflow packages stretch the same shape over 2 to 4 weeks. Anything quoted in quarters should come with a very specific reason.</p>
+
+  <div class="result-box">
+    <div class="result-title">What good looks like at handover</div>
+    <ul>
+      <li>The workflow runs in accounts you control and can export</li>
+      <li>It was tested on your real data, and the edge cases are documented</li>
+      <li>A non-technical person on your team knows how to tell it worked</li>
+      <li>The price was fixed before the build started</li>
+      <li>Support exists, but your system does not die if the vendor does</li>
+    </ul>
+  </div>
+
+  <h2>Questions That Separate Builders from Deck Sellers</h2>
+  <p>Five minutes of these on a sales call will sort your shortlist:</p>
+  <ul>
+    <li>"Show me one workflow that ran in production last month." A screenshot with the client blurred is fine. A diagram is not.</li>
+    <li>"What happens when the API you depend on returns an error at 2am?" Builders answer instantly. Everyone else improvises.</li>
+    <li>"Who owns the accounts after handover?" The only acceptable answer is you.</li>
+    <li>"What is the smallest version of this you would ship first?" Good firms shrink scope. Weak ones inflate it.</li>
+  </ul>
+  <p>If you want to map your own processes before talking to anyone, start with <a href="/blog/how-to-automate-your-business">how to automate your business</a>. Arriving with one specific painful task makes every conversation shorter and every quote sharper.</p>
+  <p><strong>Want the short version?</strong> Tell us the task that eats the most hours in your week and we will tell you whether it is automatable, what it would cost, and how long it would take. Fixed price, your accounts, live in days. <a href="/#contact">Start here</a>.</p>
+</div>
+<footer>
+  <p>© 2026 GetMicroservices · <a href="/">Home</a> · <a href="/blog/">Blog</a> · <a href="/#contact">Contact</a></p>
+</footer>
+</body>
+</html>
